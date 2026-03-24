@@ -1,0 +1,23 @@
+name = "genzboard-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+account_id = "f4e5c5cf05f2f471ac48af625b487256"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "genzboard-db"
+database_id = "58efec87-c704-41d8-a912-cffe7f6374ae"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "genzboard-media"
+
+[vars]
+ENVIRONMENT = "production"
+R2_PUBLIC_URL = "https://pub-ace4a3745bc5434eb31668aed47e8ae0.r2.dev"
+
+[dev]
+port = 8787
+local_protocol = "http"
